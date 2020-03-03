@@ -1,7 +1,7 @@
 ### 性能测试
 #### 启动常规性能测试
 ```
-solopi://startaction/performance?mode=normal&targetApp=com.eg.android.AlipayGphone&items=Battery,CPU,Memory&action=start
+solopi://startaction/performance?mode=normal&targetApp=com.xxx.xxx&items=Battery,CPU,Memory&action=start
 ```
 targetApp: 目标应用
 items: 待测项，具体项目可在性能数据列表确认
