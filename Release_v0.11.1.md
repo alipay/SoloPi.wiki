@@ -20,21 +20,27 @@
 
 #### 本期新功能示例
 - QR码生成
+
 ![生成QR码](https://gw.alipayobjects.com/mdn/rms_e29b5f/afts/img/A*JT5DQ7zYO7kAAAAAAAAAAAAAARQnAQ)
 
 - 条形码生成
+
 ![生成条形吗](https://gw.alipayobjects.com/mdn/rms_e29b5f/afts/img/A*EZ8YQKpT4_gAAAAAAAAAAAAAARQnAQ)
 
 - 历史执行结果查看
+
 ![查看历史结果](https://gw.alipayobjects.com/mdn/rms_e29b5f/afts/img/A*qJ84RrbkjH8AAAAAAAAAAAAAARQnAQ)
 
 - 控件截图信息展示
+
 ![查看控件与步骤截图信息](https://gw.alipayobjects.com/mdn/rms_e29b5f/afts/img/A*Y0qhRq2Gz1sAAAAAAAAAAAAAARQnAQ)
 
 - 操作转换
+
 ![操作转换](https://gw.alipayobjects.com/mdn/rms_e29b5f/afts/img/A*u6h1Q47NPrEAAAAAAAAAAAAAARQnAQ)
 
 - 暗黑模式
+
 ![深色模式](https://gw.alipayobjects.com/mdn/rms_e29b5f/afts/img/A*NO7aSYItP6UAAAAAAAAAAAAAARQnAQ)
 
 ##### 下载地址
