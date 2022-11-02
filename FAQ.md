@@ -191,3 +191,9 @@ A: 相关内容正在研究。
 Q: 用例执行结果有保存吗？
 
 A: 用例结果页右上角可以保存，数据存储在`/sdcard/solopi/replay`目录下
+
+<br/>
+
+Q: 如何手动下载插件并进行导入？
+
+A: 可以将GitHub中对应手机系统架构的插件（地址： https://github.com/alipay/SoloPi/tree/master/plugins ）下载到`/sdcard/solopi/patch`目录下，在SoloPi设置中点击导入插件，即可完成插件的导入，推荐导入插件后，重启下SoloPi应用，确保插件成功被应用。
